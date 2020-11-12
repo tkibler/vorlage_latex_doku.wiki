@@ -1,1 +1,1 @@
-Eine Installationsanleitung für LaTeX finden Sie unter 
+Eine Installationsanleitung für LaTeX finden Sie unter der [LaTeX Installationsanleitung](https://github.com/tkibler/vorlage_latex_doku/wiki/LaTeX-Installationsanleitung)
