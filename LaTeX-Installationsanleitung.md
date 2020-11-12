@@ -9,4 +9,62 @@ Zu finden unter: `http://miktex.org/download`
 * Auf der Downloadseite von Miktex nicht den Standard-Download-Link benutzen, sondern unter "All Downloads“ den „Net Installer“ herunterladen, beschrieben mit "...This installer allows you download all packages and install a complete TeX/LaTeX system.“
 * Laden Sie sich immer die neueste Version herunter, die unten angegebene Version ist nur exemplarisch zu sehen.
 
+Die Installation besteht aus zwei Teilen:
+a) Zunächst werden alle Installationsdateien heruntergeladen. Diese müssen auf dem Rechner auch nach der anschließenden Installation verbleiben, da MikTeX nicht  sämtliche Packages installiert, sondern manche Packages  erst nach Bedarf aus dem Downloadarchiv entpackt und installiert.
+b) Die eigentliche Installation von MikTeX
+
+Zu a)
+
+setup-2.9.6942-x64.exe ausführen
+
+Wichtig ist, die Option, „Complete MiKTeX „ auszuwählen:
+
+Mit dem Server der Uni Erlangen mache ich bisher die besten Erfahrungen:
+
+Mit „Start“ den Download starten…
+
+Zu b)
+
+Nachdem der Download beendet ist, wird das Setup erneut durchgeführt, um die eigentliche Installation vorzunehmen: setup-2.9.6942-x64.exe erneut ausführen
+
+Installation für alle User:
+
+Nachfolgend wird angegeben, wo sich die Installationsdateien befinden, welche man zuvor heruntergeladen hat – also, in diesem Beispiel:
+
+Installationsverzeichnis auswählen:
+
+In der folgenden Abfrage unbedingt „Yes“ bei „Install missing packages on-the-fly“auswählen. Ggf. sind die Schreibrechte in das Installationsverzeichnis für die Benutzer zu prüfen.
+
+Installation mit „Start“ bestätigen
+
+Das Installationsprogramm prüft nach Installation nochmals, ob es bereits Updates gibt:
+
+Installation ist abgeschlossen.
+
+# 2. Installation LaTeX Editor TeXstudio:
+
+Zu finden unter: `http://www.texstudio.org/`
+
+Setupdatei ausführen: texstudio-2.12.16-win-qt5.exe
+
+Installation starten…
+
+Close…
+
+Das war’s für die Installation, auf der folgenden Seite ist eine erste Prüfung der Installation beschrieben.
+
+# 3. Überprüfung der Installation:
+
+Texstudio öffnen
+
+Im Menu „Optionen“-„TeXstudio konfigurieren“ – „Befehle“ auswählen. Es erscheint eine Liste von LaTeX-Befehlen, welche bei korrekter Installation auf die richtigen Programme / Verzeichnisse verweist. Z.B.:
+
+* PdfLaTeX			pdflatex.exe…
+* DVI-Betrachter		C:\MikTex\miktex\bin…		(Ort des MikTex-Programms)
+* Externer PDF-Betrachter	̎C:\Program Files (x86)\Adobe…	(Ort der Adobe Acrobat Inst.)
+
+
+
+
+
 
