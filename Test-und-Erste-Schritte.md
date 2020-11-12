@@ -9,9 +9,10 @@ Netzlaufwerke oder Clouddienste zur Ablage der Datei.
 4. Versuchen Sie die Aufgaben im Dokument zu bearbeiten. Wenn Sie sehen möchten, wie sich Änderungen auswirken, müssen Sie immer wieder neu übersetzen. Sollten Fehler beim Übersetzen passieren, so stellen Sie den Zustand der letzten lauffähigen Version wieder her. Sicherungskopien helfen, einen lauffähigen Stand zu bewahren.
 5. LaTeX erzeugt ein pdf als Ziel-Dokument. Die pdf-Datei finden Sie im selben Ordner, unter welchem Sie die Datei "ErsterTest.tex" abgelegt haben.
 
+Sollten Sie Probleme mit der Installation haben, z.B. weil Sie keine Administrationsrechte auf Ihrem Computer haben, können Sie auch zum Einstige in LaTeX die Online-LaTeX-Distribution Overleaf benutzen. Ich habe damit aber wenig Erfahrung und kann Ihnen hierfür keinen Support bieten. Außerdem kenne ich die Datenschutz-Richtlinien nicht genau. Für erst Versuche ist die Verwendung sicher kein Problem. Für Dokumentationen von Arbeiten in Firmen dürfte die Nutzung eher kritisch sein.
+
 # Erste Beispiele fürs Arbeiten mit LaTeX
 
-Sollten Sie Probleme mit der Installation haben, z.B. weil Sie keine Administrationsrechte auf Ihrem Computer haben, können Sie auch die Online-LaTeX-Distribution Overleaf benutzen. Ich habe damit aber wenig Erfahrung und kann Ihnen hierfür keinen Support bieten. Außerdem kenne ich die Datenschutz-Richtlinien nicht genau. Für erst Versuche ist die Verwendung sicher kein Problem. Für Dokumentationen von Arbeiten in Firmen dürfte die Nutzung eher kritisch sein.
 
 # Weitere Anmerkungen zum Einstieg
 
