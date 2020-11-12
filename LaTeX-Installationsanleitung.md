@@ -19,7 +19,13 @@ Zu a)
 
 setup-2.9.6942-x64.exe ausführen
 
+<a href="images/copyingconditions.png"><img src="images/copyingconditions.png" height="240"></a>
+
+<a href="images/downloadmiktex.png"><img src="images/downloadmiktex.png" height="240"></a>
+
 Wichtig ist, die Option, „Complete MiKTeX „ auszuwählen:
+
+<a href="images/copyingconditions.png"><img src="images/copyingconditions.png" height="240"></a>
 
 Mit dem Server der Uni Erlangen mache ich bisher die besten Erfahrungen:
 
