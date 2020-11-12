@@ -39,7 +39,7 @@ Mit „Start“ den Download starten…
 
 <a href="images/downloading.png"><img src="images/downloading.png" height="240"></a>
 
-<a href="images/installend.png"><img src="images/installend.png" height="240"></a>
+<a href="images/downloadend.png"><img src="images/downloadend.png" height="240"></a>
 
 Zu b)
 
@@ -89,9 +89,15 @@ Installation ist abgeschlossen.
 
 Zu finden unter: `http://www.texstudio.org/`
 
+<a href="images/downloadtesstudio.png"><img src="images/downloadtesstudio.png" height="240"></a>
+
 Setupdatei ausführen: texstudio-2.12.16-win-qt5.exe
 
+<a href="images/texstudioinstallfolder.png"><img src="images/texstudioinstallfolder.png" height="240"></a>
+
 Installation starten…
+
+<a href="images/texstudiostartinstallation.png"><img src="images/texstudiostartinstallation.png" height="240"></a>
 
 Close…
 
@@ -107,7 +113,7 @@ Im Menu „Optionen“-„TeXstudio konfigurieren“ – „Befehle“ auswähle
 * DVI-Betrachter		C:\MikTex\miktex\bin…		(Ort des MikTex-Programms)
 * Externer PDF-Betrachter	̎C:\Program Files (x86)\Adobe…	(Ort der Adobe Acrobat Inst.)
 
-
+<a href="images/texstudiocheck.png"><img src="images/texstudiocheck.png" height="480"></a>
 
 
 
