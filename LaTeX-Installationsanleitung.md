@@ -9,6 +9,8 @@ Zu finden unter: `http://miktex.org/download`
 * Auf der Downloadseite von Miktex nicht den Standard-Download-Link benutzen, sondern unter "All Downloads“ den „Net Installer“ herunterladen, beschrieben mit "...This installer allows you download all packages and install a complete TeX/LaTeX system.“
 * Laden Sie sich immer die neueste Version herunter, die unten angegebene Version ist nur exemplarisch zu sehen.
 
+<a href="images/getting_miktex.png"><img src="images/getting_miktex.png" height="480"></a>
+
 Die Installation besteht aus zwei Teilen:
 a) Zunächst werden alle Installationsdateien heruntergeladen. Diese müssen auf dem Rechner auch nach der anschließenden Installation verbleiben, da MikTeX nicht  sämtliche Packages installiert, sondern manche Packages  erst nach Bedarf aus dem Downloadarchiv entpackt und installiert.
 b) Die eigentliche Installation von MikTeX
@@ -17,37 +19,85 @@ Zu a)
 
 setup-2.9.6942-x64.exe ausführen
 
-Wichtig ist, die Option, „Complete MiKTeX „ auszuwählen:
+<a href="images/copyingconditions.png"><img src="images/copyingconditions.png" height="240"></a>
+
+<a href="images/downloadmiktex.png"><img src="images/downloadmiktex.png" height="240"></a>
+
+Wichtig ist, die Option, "Complete MiKTeX" auszuwählen:
+
+<a href="images/completemiktex.png"><img src="images/completemiktex.png" height="240"></a>
 
 Mit dem Server der Uni Erlangen mache ich bisher die besten Erfahrungen:
 
+<a href="images/erlangen.png"><img src="images/erlangen.png" height="240"></a>
+
+<a href="images/downloadsistribution.png"><img src="images/downloadsistribution.png" height="240"></a>
+
+<a href="images/miktexsetupwizard.png"><img src="images/miktexsetupwizard.png" height="240"></a>
+
 Mit „Start“ den Download starten…
+
+<a href="images/downloading.png"><img src="images/downloading.png" height="240"></a>
+
+<a href="images/downloadend.png"><img src="images/downloadend.png" height="240"></a>
 
 Zu b)
 
 Nachdem der Download beendet ist, wird das Setup erneut durchgeführt, um die eigentliche Installation vorzunehmen: setup-2.9.6942-x64.exe erneut ausführen
 
+<a href="images/copyingconditions.png"><img src="images/copyingconditions.png" height="240"></a>
+
+<a href="images/installmiktex.png"><img src="images/installmiktex.png" height="240"></a>
+
+<a href="images/installmiktex.png"><img src="images/installmiktex.png" height="240"></a>
+
 Installation für alle User:
+
+<a href="images/allusers.png"><img src="images/allusers.png" height="240"></a>
 
 Nachfolgend wird angegeben, wo sich die Installationsdateien befinden, welche man zuvor heruntergeladen hat – also, in diesem Beispiel:
 
+<a href="images/localdirectory.png"><img src="images/localdirectory.png" height="240"></a>
+
 Installationsverzeichnis auswählen:
+
+<a href="images/progdirectory.png"><img src="images/progdirectory.png" height="240"></a>
 
 In der folgenden Abfrage unbedingt „Yes“ bei „Install missing packages on-the-fly“auswählen. Ggf. sind die Schreibrechte in das Installationsverzeichnis für die Benutzer zu prüfen.
 
+<a href="images/settings.png"><img src="images/settings.png" height="240"></a>
+
+<a href="images/review.png"><img src="images/review.png" height="240"></a>
+
 Installation mit „Start“ bestätigen
+
+<a href="images/installing.png"><img src="images/installing.png" height="240"></a>
+
+<a href="images/installend.png"><img src="images/installend.png" height="240"></a>
 
 Das Installationsprogramm prüft nach Installation nochmals, ob es bereits Updates gibt:
 
+<a href="images/checkupdates.png"><img src="images/checkupdates.png" height="240"></a>
+
+<a href="images/installcomplete.png"><img src="images/installcomplete.png" height="240"></a>
+
 Installation ist abgeschlossen.
+
+
 
 # 2. Installation LaTeX Editor TeXstudio:
 
 Zu finden unter: `http://www.texstudio.org/`
 
+<a href="images/downloadtesstudio.png"><img src="images/downloadtesstudio.png" height="240"></a>
+
 Setupdatei ausführen: texstudio-2.12.16-win-qt5.exe
 
+<a href="images/texstudioinstallfolder.png"><img src="images/texstudioinstallfolder.png" height="240"></a>
+
 Installation starten…
+
+<a href="images/texstudiostartinstallation.png"><img src="images/texstudiostartinstallation.png" height="240"></a>
 
 Close…
 
@@ -63,7 +113,7 @@ Im Menu „Optionen“-„TeXstudio konfigurieren“ – „Befehle“ auswähle
 * DVI-Betrachter		C:\MikTex\miktex\bin…		(Ort des MikTex-Programms)
 * Externer PDF-Betrachter	̎C:\Program Files (x86)\Adobe…	(Ort der Adobe Acrobat Inst.)
 
-
+<a href="images/texstudiocheck.png"><img src="images/texstudiocheck.png" height="480"></a>
 
 
 
