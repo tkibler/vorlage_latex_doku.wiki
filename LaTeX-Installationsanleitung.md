@@ -23,7 +23,7 @@ setup-2.9.6942-x64.exe ausführen
 
 <a href="images/downloadmiktex.png"><img src="images/downloadmiktex.png" height="240"></a>
 
-Wichtig ist, die Option, „Complete MiKTeX „ auszuwählen:
+Wichtig ist, die Option, "Complete MiKTeX" auszuwählen:
 
 <a href="images/completemiktex.png"><img src="images/completemiktex.png" height="240"></a>
 
