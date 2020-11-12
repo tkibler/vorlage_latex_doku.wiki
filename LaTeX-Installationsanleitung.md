@@ -17,6 +17,8 @@ Zu a)
 
 setup-2.9.6942-x64.exe ausführen
 
+![](/images/getting_miktex.png)
+
 Wichtig ist, die Option, „Complete MiKTeX „ auszuwählen:
 
 Mit dem Server der Uni Erlangen mache ich bisher die besten Erfahrungen:
