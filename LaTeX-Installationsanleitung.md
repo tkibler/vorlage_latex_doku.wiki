@@ -45,19 +45,45 @@ Zu b)
 
 Nachdem der Download beendet ist, wird das Setup erneut durchgeführt, um die eigentliche Installation vorzunehmen: setup-2.9.6942-x64.exe erneut ausführen
 
+<a href="images/copyingconditions.png"><img src="images/copyingconditions.png" height="240"></a>
+
+<a href="images/installmiktex.png"><img src="images/installmiktex.png" height="240"></a>
+
+<a href="images/installmiktex.png"><img src="images/installmiktex.png" height="240"></a>
+
 Installation für alle User:
+
+<a href="images/allusers.png"><img src="images/allusers.png" height="240"></a>
 
 Nachfolgend wird angegeben, wo sich die Installationsdateien befinden, welche man zuvor heruntergeladen hat – also, in diesem Beispiel:
 
+<a href="images/localdirectory.png"><img src="images/localdirectory.png" height="240"></a>
+
 Installationsverzeichnis auswählen:
+
+<a href="images/progdirectory.png"><img src="images/progdirectory.png" height="240"></a>
 
 In der folgenden Abfrage unbedingt „Yes“ bei „Install missing packages on-the-fly“auswählen. Ggf. sind die Schreibrechte in das Installationsverzeichnis für die Benutzer zu prüfen.
 
+<a href="images/settings.png"><img src="images/settings.png" height="240"></a>
+
+<a href="images/review.png"><img src="images/review.png" height="240"></a>
+
 Installation mit „Start“ bestätigen
+
+<a href="images/installing.png"><img src="images/installing.png" height="240"></a>
+
+<a href="images/installend.png"><img src="images/installend.png" height="240"></a>
 
 Das Installationsprogramm prüft nach Installation nochmals, ob es bereits Updates gibt:
 
+<a href="images/checkupdates.png"><img src="images/checkupdates.png" height="240"></a>
+
+<a href="images/installcomplete.png"><img src="images/installcomplete.png" height="240"></a>
+
 Installation ist abgeschlossen.
+
+
 
 # 2. Installation LaTeX Editor TeXstudio:
 
