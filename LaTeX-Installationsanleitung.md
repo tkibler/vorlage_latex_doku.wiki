@@ -30,12 +30,15 @@ Wichtig ist, die Option, "Complete MiKTeX" auszuwählen:
 Mit dem Server der Uni Erlangen mache ich bisher die besten Erfahrungen:
 
 <a href="images/erlangen.png"><img src="images/erlangen.png" height="240"></a>
+
 <a href="images/downloadsistribution.png"><img src="images/downloadsistribution.png" height="240"></a>
+
 <a href="images/miktexsetupwizard.png"><img src="images/miktexsetupwizard.png" height="240"></a>
 
 Mit „Start“ den Download starten…
 
 <a href="images/downloading.png"><img src="images/downloading.png" height="240"></a>
+
 <a href="images/installend.png"><img src="images/installend.png" height="240"></a>
 
 Zu b)
