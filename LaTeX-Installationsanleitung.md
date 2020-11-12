@@ -17,7 +17,7 @@ Zu a)
 
 setup-2.9.6942-x64.exe ausführen
 
-<img src="../..//wiki/images/getting_miktex.png">
+<img src="../..//wiki/images/getting_miktex.png" height="256">
 
 Wichtig ist, die Option, „Complete MiKTeX „ auszuwählen:
 
