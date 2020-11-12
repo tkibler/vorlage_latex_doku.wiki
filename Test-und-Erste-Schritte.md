@@ -13,7 +13,8 @@ Netzlaufwerke oder Clouddienste zur Ablage der Datei.
 
 Sollten Sie Probleme mit der Installation haben, z.B. weil Sie keine Administrationsrechte auf Ihrem Computer haben, können Sie auch die Online-LaTeX-Distribution Overleaf benutzen. Ich habe damit aber wenig Erfahrung und kann Ihnen hierfür keinen Support bieten. Außerdem kenne ich die Datenschutz-Richtlinien nicht genau. Für erst Versuche ist die Verwendung sicher kein Problem. Für Dokumentationen von Arbeiten in Firmen dürfte die Nutzung eher kritisch sein.
 
-P.S.: Wem die oben stehenden Erläuterungen zu knapp sind, der wird im Internet fündig.
-Als gutes Buch zur Latex-Einführung kann ich z.B. das Buch "Wissenschaftliche Arbeiten schreiben mit Latex" von Joachim Schlosser empfehlen. Mehr zu diesem Autor findet man unter [www.schlosser.info](www.schlosser.info).
+# Weitere Anmerkungen zum Einstieg
 
-P.P.S.: Seien Sie experimentierfreudig. Sie finden im Internet zu jedem erdenklichen Problem beim Erstellen eines Dokuments mit LaTeX ein Code-Beispiel (z.B. Listen, Bilder, Tabellen, Fußnoten, etc.). Oft müssen Sie weitere Pakete in die Präambel (das ist der Teil vor \begin{document}), einbinden, damit Sie neue Befehle nutzen können.
+* Wem die oben stehenden Erläuterungen zu knapp sind, der wird im Internet fündig.
+* Als gutes Buch zur Latex-Einführung kann ich z.B. das Buch "Wissenschaftliche Arbeiten schreiben mit Latex" von Joachim Schlosser empfehlen. Mehr zu diesem Autor findet man unter [www.schlosser.info](www.schlosser.info).
+* Seien Sie experimentierfreudig. Sie finden im Internet zu jedem erdenklichen Problem beim Erstellen eines Dokuments mit LaTeX ein Code-Beispiel (z.B. Listen, Bilder, Tabellen, Fußnoten, etc.). Oft müssen Sie weitere Pakete in die Präambel (das ist der Teil vor \begin{document}), einbinden, damit Sie neue Befehle nutzen können.
