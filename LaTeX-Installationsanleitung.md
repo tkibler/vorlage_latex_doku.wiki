@@ -9,9 +9,8 @@ Zu finden unter: `http://miktex.org/download`
 * Auf der Downloadseite von Miktex nicht den Standard-Download-Link benutzen, sondern unter "All Downloads“ den „Net Installer“ herunterladen, beschrieben mit "...This installer allows you download all packages and install a complete TeX/LaTeX system.“
 * Laden Sie sich immer die neueste Version herunter, die unten angegebene Version ist nur exemplarisch zu sehen.
 
-getting_miktex.png
-
 ![Getting MiKTeX](images/getting_miktex.png)
+<a href="images/getting_miktex.png"><img src="images/getting_miktex.png" height="120"></a>
 
 Die Installation besteht aus zwei Teilen:
 a) Zunächst werden alle Installationsdateien heruntergeladen. Diese müssen auf dem Rechner auch nach der anschließenden Installation verbleiben, da MikTeX nicht  sämtliche Packages installiert, sondern manche Packages  erst nach Bedarf aus dem Downloadarchiv entpackt und installiert.
