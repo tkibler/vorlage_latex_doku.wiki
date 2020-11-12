@@ -1,0 +1,1 @@
+Hier finden Sie LaTeX-Code-Beispiele, um die Installation zu testen und Tips für die ersten Schritte beim Arbeiten mit LaTeX
