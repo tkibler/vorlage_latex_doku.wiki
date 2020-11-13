@@ -2,17 +2,15 @@ Hier finden Sie LaTeX-Code-Beispiele, um die Installation zu testen und Tips fü
 
 # Erster LaTeX-Test
 
-1. Legen Sie sich auf Ihrem Rechner lokal einen Ordner für LaTeX-Dokumente an und kopieren dorthin die Datei "ErsterTest.tex". Benutzen Sie bitte zunächst keine
-Netzlaufwerke oder Clouddienste zur Ablage der Datei.
+1. Legen Sie sich auf Ihrem Rechner lokal einen Ordner für LaTeX-Dokumente an und entpacken Sie dorthin das Archiv ErsterTest.zip. Benutzen Sie bitte zunächst keine Netzlaufwerke oder Clouddienste zur Ablage der Dateien. Das Archiv ErsterTest.zip beinhaltet folgende Struktur und Dateien:
+ > ErsterTest\ErsterTest.tex
+
 2. Doppelklicken Sie auf "ErsterTest.tex". Es sollte sich TeXstudio mit dem Inhalt des Dokuments "ErsterTest.tex" öffnen.
 3. Im Menue das Symbol mit den zwei grünen, nach rechts weisenden Pfeilen (Erstellen und Anzeigen) anklicken. Nach einer kurzen Zeit sollte auf der rechten Seite des Editors das übersetzte pdf-Dokument sichtbar sein. Wenn nicht, dann hilft ggf. ein Klick auf das Symbol mit der Lupe (drei Symbole neben "Erstellen und Anzeigen").
 4. Versuchen Sie die Aufgaben im Dokument zu bearbeiten. Wenn Sie sehen möchten, wie sich Änderungen auswirken, müssen Sie immer wieder neu übersetzen. Sollten Fehler beim Übersetzen passieren, so stellen Sie den Zustand der letzten lauffähigen Version wieder her. Sicherungskopien helfen, einen lauffähigen Stand zu bewahren.
 5. LaTeX erzeugt ein pdf als Ziel-Dokument. Die pdf-Datei finden Sie im selben Ordner, unter welchem Sie die Datei "ErsterTest.tex" abgelegt haben.
 
 Sollten Sie Probleme mit der Installation haben, z.B. weil Sie keine Administrationsrechte auf Ihrem Computer haben, können Sie auch zum Einstige in LaTeX die Online-LaTeX-Distribution Overleaf benutzen. Ich habe damit aber wenig Erfahrung und kann Ihnen hierfür keinen Support bieten. Außerdem kenne ich die Datenschutz-Richtlinien nicht genau. Für erst Versuche ist die Verwendung sicher kein Problem. Für Dokumentationen von Arbeiten in Firmen dürfte die Nutzung eher kritisch sein.
-
-# Erste Beispiele fürs Arbeiten mit LaTeX
-
 
 # Weitere Anmerkungen zum Einstieg
 
