@@ -2,7 +2,7 @@ Hier finden Sie LaTeX-Code-Beispiele, um die Installation zu testen und Tips fü
 
 # Erster LaTeX-Test
 
-1. Legen Sie sich auf Ihrem Rechner lokal einen Ordner für LaTeX-Dokumente an und entpacken Sie dorthin das Archiv ErsterTest.zip und behalten die Ordnerstruktur bei. Benutzen Sie bitte zunächst keine Netzlaufwerke oder Clouddienste zur Ablage der Dateien.
+1. Legen Sie sich auf Ihrem Rechner lokal einen Ordner für Ihre LaTeX-Dokumente an und entpacken Sie dorthin das Archiv ErsterTest.zip. Behalten die Ordnerstruktur bei und prüfen, ob Sie vollständige Zugriffsrechte auf alle Dateien und Ordner haben.
 
 > [Download Archiv ErsterTest.zip](https://github.com/tkibler/vorlage_latex_doku/wiki/ErsterTest.zip)
 
