@@ -1,1 +1,1 @@
-Welcome to the vorlage_latex_doku wiki!
+In diesem Wiki finden Sie eine [Installationsanleitung](https://github.com/tkibler/vorlage_latex_doku/wiki/LaTeX-Installationsanleitung)und eine [Kurzeinführung für LaTeX](https://github.com/tkibler/vorlage_latex_doku/wiki/Test-und-erste-Schritte).
