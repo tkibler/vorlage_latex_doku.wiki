@@ -3,7 +3,9 @@ Hier finden Sie LaTeX-Code-Beispiele, um die Installation zu testen und Tips fü
 # Erster LaTeX-Test
 
 1. Legen Sie sich auf Ihrem Rechner lokal einen Ordner für LaTeX-Dokumente an und entpacken Sie dorthin das Archiv ErsterTest.zip. Benutzen Sie bitte zunächst keine Netzlaufwerke oder Clouddienste zur Ablage der Dateien. Das Archiv ErsterTest.zip beinhaltet folgende Struktur und Dateien:
- > ErsterTest\ErsterTest.tex
+ > * ErsterTest\ErsterTest.tex
+ > * ErsterTest\images\testbild.png
+ > * ErsterTest\literature\literatur1.bib
 
 2. Doppelklicken Sie auf "ErsterTest.tex". Es sollte sich TeXstudio mit dem Inhalt des Dokuments "ErsterTest.tex" öffnen.
 3. Im Menue das Symbol mit den zwei grünen, nach rechts weisenden Pfeilen (Erstellen und Anzeigen) anklicken. Nach einer kurzen Zeit sollte auf der rechten Seite des Editors das übersetzte pdf-Dokument sichtbar sein. Wenn nicht, dann hilft ggf. ein Klick auf das Symbol mit der Lupe (drei Symbole neben "Erstellen und Anzeigen").
