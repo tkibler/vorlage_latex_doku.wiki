@@ -51,7 +51,7 @@ Nachdem der Download beendet ist, wird das Setup erneut durchgeführt, um die ei
 
 <a href="images/installmiktex.png"><img src="images/installmiktex.png" height="240"></a>
 
-Installation nur für den eihenen User (only for me) [Achtung, das unten stehende Bild ist hierzu nicht passend - wird baldmöglichst aktualisiert]:
+Installation nur für den eigenen User (only for me) [Achtung, das unten stehende Bild ist hierzu nicht passend - wird baldmöglichst aktualisiert]:
 
 <a href="images/allusers.png"><img src="images/allusers.png" height="240"></a>
 
