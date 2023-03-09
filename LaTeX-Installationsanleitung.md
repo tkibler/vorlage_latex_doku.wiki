@@ -3,7 +3,7 @@ Diese Anleitung erlaubt eine schnelle Einrichtung einer Umgebung, um Dokumente m
 # 1. Installation der LaTeX Distribution:
 
 Zu finden unter: `http://miktex.org/download`
-* Vor der Installation sollte Adobe Acrobat oder Adobe Acrobat DC installiert sein.
+* Vor der Installation sollte ein PDF-Viewer (Adobe Acrobat, Foxit, etc.) installiert sein.
 * Laden Sie das komplette Paket vom Internet und führen Sie eine vollständige Installation aller Pakete aus. Das ist sehr wichtig, weil die Erfahrung zeigt, dass andere Varianten nicht in jedem Fall funktionieren.
 * Stabile Internet-Verbindung und eine Installation "am Stück“ ist Bedingung für eine erfolgreiche Installation.
 * Auf der Downloadseite von Miktex nicht den Standard-Download-Link benutzen, sondern unter "All Downloads“ den „Net Installer“ herunterladen, beschrieben mit "...This installer allows you download all packages and install a complete TeX/LaTeX system.“
@@ -51,7 +51,7 @@ Nachdem der Download beendet ist, wird das Setup erneut durchgeführt, um die ei
 
 <a href="images/installmiktex.png"><img src="images/installmiktex.png" height="240"></a>
 
-Installation für alle User:
+Installation nur für den eihenen User (only for me) [Achtung, das unten stehende Bild ist hierzu nicht passend - wird baldmöglichst aktualisiert]:
 
 <a href="images/allusers.png"><img src="images/allusers.png" height="240"></a>
 
