@@ -2,7 +2,7 @@ Diese Anleitung erlaubt eine schnelle Einrichtung einer Umgebung, um Dokumente m
 
 # 1. Installation der LaTeX Distribution:
 
-## Installation für Windows
+## Installation unter Windows
 
 Zu finden unter: `http://miktex.org/download`
 * Vor der Installation sollte ein PDF-Viewer (Adobe Acrobat, Foxit, etc.) installiert sein.
@@ -85,9 +85,8 @@ Das Installationsprogramm prüft nach Installation nochmals, ob es bereits Updat
 
 Installation ist abgeschlossen.
 
-## Anmerkungen zur Installation für MacOS
+## Anmerkungen zur Installation unter MacOS
 
-**MikTex / Latex Distribution unter MacOS**
 Unter MacOS kann es vor allem auf neueren Macs mit M-Prozessoren zu Problemen bei der Installation von MikTex kommen, da MikTex aktuell nur für X86-basierte Prozessoren verfügbar ist. 
 
 Wenn man einen Mac benutzen möchte empfehle ich die MacTeX Latex Distribution welche Sie hier finden: 
