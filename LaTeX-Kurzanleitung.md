@@ -21,6 +21,6 @@ Sollten Sie Probleme mit der Installation haben, z.B. weil Sie keine Administrat
 # Weitere Anmerkungen zum Einstieg
 
 * Wem die oben stehenden Erläuterungen zu knapp sind, der wird im Internet fündig.
-* Als gutes Buch zur Latex-Einführung kann ich z.B. das Buch "Wissenschaftliche Arbeiten schreiben mit Latex" von Joachim Schlosser empfehlen. Mehr zu diesem Autor findet man unter [https://www.schlosser.info](www.schlosser.info).
+* Als gutes Buch zur Latex-Einführung kann ich z.B. das Buch "Wissenschaftliche Arbeiten schreiben mit Latex" von Joachim Schlosser empfehlen. Mehr zu diesem Autor findet man unter [https://www.schlosser.info](https://www.schlosser.info).
 * Seien Sie experimentierfreudig. Sie finden im Internet zu jedem erdenklichen Problem beim Erstellen eines Dokuments mit LaTeX ein Code-Beispiel (z.B. Listen, Bilder, Tabellen, Fußnoten, etc.). Oft müssen Sie weitere Pakete in die Präambel (das ist der Teil vor \begin{document}), einbinden, damit Sie neue Befehle nutzen können.
 * Sollte sich ein LaTeX-Projekt nicht kompilieren lassen, obwohl alles korrekt erscheint, kann das Löschen der Hilfsdateien hilfreich sein. In TeXstudio finden Sie diesen Befehl unter Tools - Hilfsdateien aufräumen.
