@@ -43,9 +43,9 @@ Mit „Start“ den Download starten…
 
 <a href="images/downloadend.png"><img src="images/downloadend.png" height="240"></a>
 
-… und abshließend den Downloadprozess mit "Close" schließen.
+… und abschließend den Downloadprozess mit "Close" schließen.
 
-<a href="images/downloadend.png"><img src="images/complete1.png" height="240"></a>
+<a href="images/complete1.png"><img src="images/complete1.png" height="240"></a>
 
 Zu b)
 
