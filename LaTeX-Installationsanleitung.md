@@ -55,7 +55,7 @@ Nun "Install MiKTeX" auswählen
 
 und "Complete MiKTeX" auswählen:
 
-<a href="images/installpackageset.png"><img src="images/installpackageset.png" height="240"></a>
+<a href="images/packageset.png"><img src="images/packageset.png" height="240"></a>
 
 Installation nur für den eigenen User (only for me):
 
