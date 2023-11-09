@@ -79,9 +79,7 @@ Installation mit „Start“ bestätigen
 
 <a href="images/installing.png"><img src="images/installing.png" height="240"></a>
 
-<a href="images/installend.png"><img src="images/installend.png" height="240"></a>
-
-… und abschließend den Installationsprozess mit "Weiter" beenden. Das Installationsprogramm prüft nach der Installation nochmals, ob es bereits Updates gibt:
+… und am Ende der Installation den Installationsprozess mit "Weiter" beenden. Das Installationsprogramm prüft nach der Installation nochmals, ob es bereits Updates gibt:
 
 <a href="images/checkupdates.png"><img src="images/checkupdates.png" height="240"></a>
 
