@@ -19,7 +19,7 @@ b) Die eigentliche Installation von MikTeX
 
 Zu a)
 
-setup-2.9.6942-x64.exe ausführen
+setup-5.6.1+3f4a6a7-x64.exe ausführen
 
 <a href="images/copyingconditions.png"><img src="images/copyingconditions.png" height="240"></a>
 
@@ -43,19 +43,25 @@ Mit „Start“ den Download starten…
 
 <a href="images/downloadend.png"><img src="images/downloadend.png" height="240"></a>
 
+… und abshließend den Downloadprozess mit "Close" schließen.
+
+<a href="images/downloadend.png"><img src="images/complete1.png" height="240"></a>
+
 Zu b)
 
-Nachdem der Download beendet ist, wird das Setup erneut durchgeführt, um die eigentliche Installation vorzunehmen: setup-2.9.6942-x64.exe erneut ausführen
+Nachdem der Download beendet ist, wird das Setup erneut durchgeführt, um die eigentliche Installation vorzunehmen: setup-5.6.1+3f4a6a7-x64.exe erneut ausführen
 
 <a href="images/copyingconditions.png"><img src="images/copyingconditions.png" height="240"></a>
 
 <a href="images/installmiktex.png"><img src="images/installmiktex.png" height="240"></a>
 
-<a href="images/installmiktex.png"><img src="images/installmiktex.png" height="240"></a>
+"Complete MiKTeX" auswählen
 
-Installation nur für den eigenen User (only for me) [Achtung, das unten stehende Bild ist hierzu nicht passend - wird baldmöglichst aktualisiert]:
+<a href="images/installcomplete.png"><img src="images/installcomplete.png" height="240"></a>
 
-<a href="images/allusers.png"><img src="images/allusers.png" height="240"></a>
+Installation nur für den eigenen User (only for me):
+
+<a href="images/onlyme.png"><img src="images/onlyme.png" height="240"></a>
 
 Nachfolgend wird angegeben, wo sich die Installationsdateien befinden, welche man zuvor heruntergeladen hat – also, in diesem Beispiel:
 
