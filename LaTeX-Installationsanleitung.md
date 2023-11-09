@@ -41,7 +41,7 @@ Mit „Start“ den Download starten…
 
 <a href="images/downloading.png"><img src="images/downloading.png" height="240"></a>
 
-… nach abschließend den Downloadprozess mit "Weiter" und "Close" beenden.
+… und abschließend den Downloadprozess mit "Weiter" und "Close" beenden.
 
 Zu b)
 
@@ -49,7 +49,13 @@ Nachdem der Download beendet ist, wird das Setup erneut durchgeführt, um die ei
 
 <a href="images/copyingconditions.png"><img src="images/copyingconditions.png" height="240"></a>
 
+Nun "Install MiKTeX" auswählen
+
 <a href="images/installmiktex.png"><img src="images/installmiktex.png" height="240"></a>
+
+und "Complete MiKTeX" auswählen:
+
+<a href="images/completemiktex.png"><img src="images/completemiktex.png" height="240"></a>
 
 Installation nur für den eigenen User (only for me):
 
@@ -75,7 +81,7 @@ Installation mit „Start“ bestätigen
 
 <a href="images/installend.png"><img src="images/installend.png" height="240"></a>
 
-Das Installationsprogramm prüft nach Installation nochmals, ob es bereits Updates gibt:
+… und abschließend den Installationsprozess mit "Weiter" beenden. Das Installationsprogramm prüft nach der Installation nochmals, ob es bereits Updates gibt:
 
 <a href="images/checkupdates.png"><img src="images/checkupdates.png" height="240"></a>
 
