@@ -85,7 +85,7 @@ Installation mit „Start“ bestätigen
 
 <a href="images/installcomplete.png"><img src="images/installcomplete.png" height="240"></a>
 
-Installation ist abgeschlossen.
+Die Installation ist nun abgeschlossen.
 
 ## Anmerkungen zur Installation unter MacOS
 
