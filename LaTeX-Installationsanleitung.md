@@ -55,10 +55,6 @@ Nachdem der Download beendet ist, wird das Setup erneut durchgeführt, um die ei
 
 <a href="images/installmiktex.png"><img src="images/installmiktex.png" height="240"></a>
 
-"Complete MiKTeX" auswählen
-
-<a href="images/installcomplete.png"><img src="images/installcomplete.png" height="240"></a>
-
 Installation nur für den eigenen User (only for me):
 
 <a href="images/onlyme.png"><img src="images/onlyme.png" height="240"></a>
